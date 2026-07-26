@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Services | Dylane Sylla - Développeur Web & Software</title>
+    <meta name="description" content="Services de développement web par Dylane Sylla : Création de sites vitrines, intégration HTML/CSS, interfaces responsives et maintenance.">
+    <meta name="author" content="Dylane Sylla">
+
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="preloader-spinner"></div>
+        <div class="preloader-title">Dylane Sylla</div>
+    </div>
+
+    <canvas id="particles-canvas"></canvas>
+
+    <header class="header-navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" aria-label="Accueil Dylane Sylla">
+                <img src="images/logo.png" alt="Logo DS Dylane Sylla">
+                <span class="brand-name">Dylane <span>Sylla</span></span>
+            </a>
+
+            <nav aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="about.html" class="nav-link">À propos</a></li>
+                    <li><a href="skills.html" class="nav-link">Compétences</a></li>
+                    <li><a href="education.html" class="nav-link">Formation</a></li>
+                    <li><a href="projects.html" class="nav-link">Projets</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="interests.html" class="nav-link">Passions</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-toggle" aria-label="Ouvrir le menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+
+        <section class="section-container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Offres & Prestations</span>
+                <h1 class="section-title">Mes Services</h1>
+                <p class="section-subtitle">Solutions web sur-mesure pour vous aider à concrétiser vos projets digitaux avec élégance et performance.</p>
+                <div class="gold-divider"></div>
+            </div>
+
+            <div class="grid-3" style="margin-bottom: 60px;">
+
+                <div class="glass-card reveal-up delay-1" style="position: relative;">
+                    <div style="width: 60px; height: 60px; border-radius: 16px; background: var(--gold-gradient); display: flex; align-items: center; justify-content: center; color: #FFFFFF; font-size: 1.6rem; margin-bottom: 25px; box-shadow: var(--shadow-gold);">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h2 style="font-size: 1.4rem; margin-bottom: 15px;">Développement Web</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7;">
+                        Conception et codage d'applications web sur-mesure en Vanilla JS, PHP et C#, optimisées pour la rapidité, la sécurité et la scalabilité.
+                    </p>
+                </div>
+
+                <div class="glass-card reveal-up delay-2" style="position: relative;">
+                    <div style="width: 60px; height: 60px; border-radius: 16px; background: var(--gold-gradient); display: flex; align-items: center; justify-content: center; color: #FFFFFF; font-size: 1.6rem; margin-bottom: 25px; box-shadow: var(--shadow-gold);">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h2 style="font-size: 1.4rem; margin-bottom: 15px;">Création de Sites Vitrines</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7;">
+                        Réalisation de sites vitrines modernes, captivants et haut de gamme pour mettre en valeur votre marque ou votre activité professionnelle.
+                    </p>
+                </div>
+
+                <div class="glass-card reveal-up delay-3" style="position: relative;">
+                    <div style="width: 60px; height: 60px; border-radius: 16px; background: var(--gold-gradient); display: flex; align-items: center; justify-content: center; color: #FFFFFF; font-size: 1.6rem; margin-bottom: 25px; box-shadow: var(--shadow-gold);">
+                        <i class="fa-solid fa-wrench"></i>
+                    </div>
+                    <h2 style="font-size: 1.4rem; margin-bottom: 15px;">Maintenance Web</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7;">
+                        Suivi technique, correction de bugs, mises à jour de sécurité et optimisation des performances pour garantir la pérennité de votre site.
+                    </p>
+                </div>
+
+                <div class="glass-card reveal-up delay-1" style="position: relative;">
+                    <div style="width: 60px; height: 60px; border-radius: 16px; background: var(--gold-gradient); display: flex; align-items: center; justify-content: center; color: #FFFFFF; font-size: 1.6rem; margin-bottom: 25px; box-shadow: var(--shadow-gold);">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h2 style="font-size: 1.4rem; margin-bottom: 15px;">Intégration HTML5 / CSS3</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7;">
+                        Transformation fidèle de vos maquettes Figma, Adobe XD ou Photoshop en code HTML/CSS propre, valide W3C et parfaitement structuré.
+                    </p>
+                </div>
+
+                <div class="glass-card reveal-up delay-2" style="position: relative;">
+                    <div style="width: 60px; height: 60px; border-radius: 16px; background: var(--gold-gradient); display: flex; align-items: center; justify-content: center; color: #FFFFFF; font-size: 1.6rem; margin-bottom: 25px; box-shadow: var(--shadow-gold);">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h2 style="font-size: 1.4rem; margin-bottom: 15px;">Interfaces Responsives</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.7;">
+                        Adaptation ergonomique parfaite de vos sites sur smartphones, tablettes, ordinateurs portables et grands écrans.
+                    </p>
+                </div>
+
+                <div class="glass-card reveal-up delay-3" style="background: linear-gradient(135deg, rgba(212,175,55,0.08) 0%, rgba(255,255,255,1) 100%); border-color: var(--gold-primary); display: flex; flex-direction: column; justify-content: center; text-align: center;">
+                    <h2 style="font-size: 1.4rem; margin-bottom: 15px;">Un projet en tête ?</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px;">
+                        Parlons de vos besoins et établissons ensemble une stratégie efficace.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary" style="margin: 0 auto;">Discutons-en <i class="fa-solid fa-comments"></i></a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer-luxury">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="brand-logo">
+                    <img src="images/logo.png" alt="Logo Footer DS">
+                    <span class="brand-name" style="color: #FFFFFF;">Dylane <span style="color: var(--gold-light);">Sylla</span></span>
+                </a>
+                <p>Étudiant en Génie Logiciel à Sup'Info Dakar. Développeur d'applications web modernes et futur Price Engineer.</p>
+            </div>
+            <div>
+                <h4 class="footer-title">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="skills.html">Compétences</a></li>
+                    <li><a href="projects.html">Projets</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Suivez-moi</h4>
+                <div class="social-icons" style="margin-bottom: 20px;">
+                    <a href="https://github.com/BlackWolfFX" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                <p style="color: #AAAAAA; font-size: 0.85rem;"><i class="fa-solid fa-location-dot" style="color: var(--gold-primary);"></i> Dakar, Sénégal</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>&copy; <span id="currentYear"></span> Dylane Sylla. Tous droits réservés.</div>
+            <div>Conçu avec passion • White & Gold Edition</div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/cursor.js"></script>
+</body>
+</html>

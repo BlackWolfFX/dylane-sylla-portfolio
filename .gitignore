@@ -1,0 +1,16 @@
+# Système d'exploitation / OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# IDE & Éditeurs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs et fichiers temporaires
+*.log
+tmp/
+scratch/

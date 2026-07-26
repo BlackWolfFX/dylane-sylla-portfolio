@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>À Propos | Dylane Sylla - Génie Logiciel & Price Engineering</title>
+    <meta name="description" content="Découvrez le parcours de Dylane Sylla, étudiant de 22 ans en Génie Logiciel à Sup'Info Dakar et futur Price Engineer dans la Finance.">
+    <meta name="author" content="Dylane Sylla">
+
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="preloader-spinner"></div>
+        <div class="preloader-title">Dylane Sylla</div>
+    </div>
+
+    <canvas id="particles-canvas"></canvas>
+
+    <header class="header-navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" aria-label="Accueil Dylane Sylla">
+                <img src="images/logo.png" alt="Logo DS Dylane Sylla">
+                <span class="brand-name">Dylane <span>Sylla</span></span>
+            </a>
+
+            <nav aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="about.html" class="nav-link active">À propos</a></li>
+                    <li><a href="skills.html" class="nav-link">Compétences</a></li>
+                    <li><a href="education.html" class="nav-link">Formation</a></li>
+                    <li><a href="projects.html" class="nav-link">Projets</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="interests.html" class="nav-link">Passions</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-toggle" aria-label="Ouvrir le menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+
+        <section class="section-container" style="padding-bottom: 30px;">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Parcours & Vision</span>
+                <h1 class="section-title">À Propos de Moi</h1>
+                <p class="section-subtitle">Découvrez mon identité, mes passions et mon ambition professionnelle.</p>
+                <div class="gold-divider"></div>
+            </div>
+        </section>
+
+        <section class="section-container" style="padding-top: 0;">
+            <div class="grid-2" style="align-items: center;">
+
+                <div class="reveal-left" style="text-align: center;">
+                    <div style="position: relative; display: inline-block;">
+                        
+                        <img src="images/profile.jpg" alt="Dylane Sylla" style="width: 100%; max-width: 420px; border-radius: 24px; box-shadow: var(--shadow-gold); border: 2px solid var(--border-light);">
+
+                        <div class="glass-card" style="position: absolute; bottom: -25px; right: -15px; padding: 18px 25px;">
+                            <div style="font-size: 0.85rem; color: var(--gold-dark); font-weight: 700; text-transform: uppercase;">Âge & Localisation</div>
+                            <div style="font-size: 1.1rem; font-weight: 700; color: var(--text-primary);">22 Ans • Dakar, Sénégal</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal-right">
+                    <span class="section-tag" style="margin-bottom: 10px;">Présentation</span>
+                    <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Transformez les défis complexes en solutions concrètes.</h2>
+
+                    <p style="color: var(--text-secondary); margin-bottom: 20px; font-size: 1.05rem;">
+                        Je m'appelle <strong>Dylane Sylla</strong>, étudiant en deuxième année de Génie Logiciel à Sup'Info de Dakar. Passionné par le développement informatique et les nouvelles technologies, je m'investis constamment dans l'apprentissage de nouvelles compétences afin de concevoir des applications modernes, performantes et intuitives.
+                    </p>
+                    <p style="color: var(--text-secondary); margin-bottom: 30px; font-size: 1.05rem;">
+                        Curieux, rigoureux et motivé, j'aime relever des défis techniques et transformer des idées en solutions concrètes. Mon objectif est de devenir un développeur compétent capable de contribuer à des projets innovants et à fort impact.
+                    </p>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 35px;">
+                        <div><strong style="color: var(--gold-dark);">Établissement :</strong> Sup'Info Dakar</div>
+                        <div><strong style="color: var(--gold-dark);">Formation :</strong> Génie Logiciel (2e Année)</div>
+                        <div><strong style="color: var(--gold-dark);">Ville :</strong> Dakar, Sénégal</div>
+                        <div><strong style="color: var(--gold-dark);">Spécialité visée :</strong> Price Engineer</div>
+                    </div>
+
+                    <a href="cv/cv.pdf" target="_blank" class="btn btn-primary">
+                        Télécharger mon CV complet <i class="fa-solid fa-file-pdf"></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section style="background: var(--bg-secondary); padding: 80px 20px; border-y: 1px solid var(--border-subtle);">
+            <div class="section-container" style="padding: 0;">
+                <div class="section-header reveal-up">
+                    <span class="section-tag">Vision d'Avenir</span>
+                    <h2 class="section-title">Objectif Professionnel</h2>
+                    <p class="section-subtitle">Ma trajectoire vers l'ingénierie financière et la modélisation des prix.</p>
+                    <div class="gold-divider"></div>
+                </div>
+
+                <div class="glass-card reveal-up" style="max-width: 900px; margin: 0 auto; text-align: center; padding: 50px;">
+                    <i class="fa-solid fa-chart-pie" style="font-size: 3.5rem; color: var(--gold-primary); margin-bottom: 20px;"></i>
+                    <h3 style="font-size: 2rem; margin-bottom: 15px;">Devenir Price Engineer spécialisé dans la Finance</h3>
+                    
+                    <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.8; margin-bottom: 30px;">
+                        Combiner la puissance du Génie Logiciel, des structures algorithmiques et de la modélisation mathématique pour concevoir des systèmes d'évaluation financière et de gestion algorithmique des prix. Mon ambition est d'apporter des solutions logicielles d'une précision chirurgicale aux marchés financiers.
+                    </p>
+
+                    <div class="grid-3" style="margin-top: 30px; text-align: left;">
+                        <div style="background: #FFFFFF; padding: 20px; border-radius: 12px; border: 1px solid var(--border-subtle);">
+                            <h4 style="color: var(--gold-dark); margin-bottom: 8px;"><i class="fa-solid fa-calculator"></i> Quantitative Tech</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">Application des modèles informatiques avancés aux analyses financières.</p>
+                        </div>
+                        <div style="background: #FFFFFF; padding: 20px; border-radius: 12px; border: 1px solid var(--border-subtle);">
+                            <h4 style="color: var(--gold-dark); margin-bottom: 8px;"><i class="fa-solid fa-robot"></i> Modélisation IA</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">Intégration de l'apprentissage automatique dans les prédictions financières.</p>
+                        </div>
+                        <div style="background: #FFFFFF; padding: 20px; border-radius: 12px; border: 1px solid var(--border-subtle);">
+                            <h4 style="color: var(--gold-dark); margin-bottom: 8px;"><i class="fa-solid fa-shield-halved"></i> Performance & Fiabilité</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">Conception de systèmes à haute résilience sans marge d'erreur.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Valeurs</span>
+                <h2 class="section-title">Mes Principes de Travail</h2>
+                <div class="gold-divider"></div>
+            </div>
+
+            <div class="grid-4">
+                <div class="glass-card reveal-up delay-1">
+                    <i class="fa-solid fa-bullseye" style="font-size: 2.2rem; color: var(--gold-primary); margin-bottom: 15px;"></i>
+                    <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Rigueur</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary);">Attention méticuleuse à la propreté du code, à la structure des bases de données et aux algorithmes.</p>
+                </div>
+
+                <div class="glass-card reveal-up delay-2">
+                    <i class="fa-solid fa-lightbulb" style="font-size: 2.2rem; color: var(--gold-primary); margin-bottom: 15px;"></i>
+                    <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Innovation</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary);">Recherche constante de technologies d'avant-garde pour résoudre des problématiques modernes.</p>
+                </div>
+
+                <div class="glass-card reveal-up delay-3">
+                    <i class="fa-solid fa-crown" style="font-size: 2.2rem; color: var(--gold-primary); margin-bottom: 15px;"></i>
+                    <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Excellence</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary);">Souci constant de la qualité visuelle, de la vitesse d'exécution et de l'ergonomie (UX/UI).</p>
+                </div>
+
+                <div class="glass-card reveal-up delay-4">
+                    <i class="fa-solid fa-book-open-reader" style="font-size: 2.2rem; color: var(--gold-primary); margin-bottom: 15px;"></i>
+                    <h3 style="font-size: 1.2rem; margin-bottom: 10px;">Curiosité</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary);">Apprentissage continu de nouveaux frameworks, langages et approches algorithmiques.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer-luxury">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="brand-logo">
+                    <img src="images/logo.png" alt="Logo Footer DS">
+                    <span class="brand-name" style="color: #FFFFFF;">Dylane <span style="color: var(--gold-light);">Sylla</span></span>
+                </a>
+                <p>Étudiant en Génie Logiciel à Sup'Info Dakar. Développeur d'applications web modernes et futur Price Engineer.</p>
+            </div>
+            <div>
+                <h4 class="footer-title">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="skills.html">Compétences</a></li>
+                    <li><a href="projects.html">Projets</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Suivez-moi</h4>
+                <div class="social-icons" style="margin-bottom: 20px;">
+                    <a href="https://github.com/BlackWolfFX" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                <p style="color: #AAAAAA; font-size: 0.85rem;"><i class="fa-solid fa-location-dot" style="color: var(--gold-primary);"></i> Dakar, Sénégal</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>&copy; <span id="currentYear"></span> Dylane Sylla. Tous droits réservés.</div>
+            <div>Conçu avec passion • White & Gold Edition</div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/cursor.js"></script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Compétences | Dylane Sylla - Génie Logiciel</title>
+    <meta name="description" content="Découvrez les compétences techniques de Dylane Sylla : HTML5, CSS3, JavaScript, PHP, C#, Python, Java, C++, React, Node.js, Laravel, MySQL, Git.">
+    <meta name="author" content="Dylane Sylla">
+
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="preloader-spinner"></div>
+        <div class="preloader-title">Dylane Sylla</div>
+    </div>
+
+    <canvas id="particles-canvas"></canvas>
+
+    <header class="header-navbar">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo" aria-label="Accueil Dylane Sylla">
+                <img src="images/logo.png" alt="Logo DS Dylane Sylla">
+                <span class="brand-name">Dylane <span>Sylla</span></span>
+            </a>
+
+            <nav aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="about.html" class="nav-link">À propos</a></li>
+                    <li><a href="skills.html" class="nav-link active">Compétences</a></li>
+                    <li><a href="education.html" class="nav-link">Formation</a></li>
+                    <li><a href="projects.html" class="nav-link">Projets</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="interests.html" class="nav-link">Passions</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-toggle" aria-label="Ouvrir le menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+
+        <section class="section-container">
+            <div class="section-header reveal-up">
+                <span class="section-tag">Savoir-Faire Technique</span>
+                <h1 class="section-title">Mes Compétences</h1>
+                <p class="section-subtitle">Langages, frameworks, bases de données et outils maîtrisés durant ma formation et mes projets personnels.</p>
+                <div class="gold-divider"></div>
+            </div>
+
+            <div style="margin-bottom: 60px;">
+                <h2 style="font-size: 1.6rem; margin-bottom: 25px; color: var(--gold-dark); border-bottom: 2px solid var(--border-light); padding-bottom: 10px;">
+                    <i class="fa-solid fa-code"></i> Développement Web Frontend
+                </h2>
+
+                <div class="grid-2">
+
+                    <div class="glass-card skill-card reveal-up delay-1">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-html5" style="font-size: 1.8rem; color: #E34F26;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">HTML5</span>
+                            </div>
+                            
+                            <span style="font-weight: 700; color: var(--gold-dark);">90%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            
+                            <div class="skill-bar-fill" data-percentage="90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-2">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-css3-alt" style="font-size: 1.8rem; color: #1572B6;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">CSS3 (Vanilla & Animations)</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">85%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-3">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-square-js" style="font-size: 1.8rem; color: #F7DF1E;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">JavaScript Vanilla (ES6+)</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">80%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-4">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-react" style="font-size: 1.8rem; color: #61DAFB;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">React.js</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">70%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="70%"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div style="margin-bottom: 60px;">
+                <h2 style="font-size: 1.6rem; margin-bottom: 25px; color: var(--gold-dark); border-bottom: 2px solid var(--border-light); padding-bottom: 10px;">
+                    <i class="fa-solid fa-server"></i> Backend & Langages de Programmation
+                </h2>
+
+                <div class="grid-2">
+
+                    <div class="glass-card skill-card reveal-up delay-1">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-php" style="font-size: 1.8rem; color: #777BB4;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">PHP</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">80%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-2">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-solid fa-code" style="font-size: 1.8rem; color: #239120;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">C# (.NET)</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">75%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-3">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-python" style="font-size: 1.8rem; color: #3776AB;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">Python</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">75%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-4">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-java" style="font-size: 1.8rem; color: #007396;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">Java</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">70%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="70%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-1">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-solid fa-gear" style="font-size: 1.8rem; color: #00599C;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">C++</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">65%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="65%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-2">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-node-js" style="font-size: 1.8rem; color: #339933;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">Node.js</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">70%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="70%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-3">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-laravel" style="font-size: 1.8rem; color: #FF2D20;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">Laravel</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">65%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="65%"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div>
+                <h2 style="font-size: 1.6rem; margin-bottom: 25px; color: var(--gold-dark); border-bottom: 2px solid var(--border-light); padding-bottom: 10px;">
+                    <i class="fa-solid fa-database"></i> Bases de Données & Environnements
+                </h2>
+
+                <div class="grid-3">
+
+                    <div class="glass-card skill-card reveal-up delay-1">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-solid fa-database" style="font-size: 1.8rem; color: #4479A1;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">MySQL</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">85%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-2">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-brands fa-git-alt" style="font-size: 1.8rem; color: #F05032;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">Git & GitHub</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">85%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card skill-card reveal-up delay-3">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <i class="fa-solid fa-box-archive" style="font-size: 1.8rem; color: #FB7A24;"></i>
+                                <span style="font-weight: 700; font-size: 1.1rem;">XAMPP / Serveurs</span>
+                            </div>
+                            <span style="font-weight: 700; color: var(--gold-dark);">80%</span>
+                        </div>
+                        <div style="height: 10px; background: rgba(0,0,0,0.06); border-radius: 10px; overflow: hidden;">
+                            <div class="skill-bar-fill" data-percentage="80%"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer-luxury">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="brand-logo">
+                    <img src="images/logo.png" alt="Logo Footer DS">
+                    <span class="brand-name" style="color: #FFFFFF;">Dylane <span style="color: var(--gold-light);">Sylla</span></span>
+                </a>
+                <p>Étudiant en Génie Logiciel à Sup'Info Dakar. Développeur d'applications web modernes et futur Price Engineer.</p>
+            </div>
+            <div>
+                <h4 class="footer-title">Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À Propos</a></li>
+                    <li><a href="skills.html">Compétences</a></li>
+                    <li><a href="projects.html">Projets</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="footer-title">Suivez-moi</h4>
+                <div class="social-icons" style="margin-bottom: 20px;">
+                    <a href="https://github.com/BlackWolfFX" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                <p style="color: #AAAAAA; font-size: 0.85rem;"><i class="fa-solid fa-location-dot" style="color: var(--gold-primary);"></i> Dakar, Sénégal</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>&copy; <span id="currentYear"></span> Dylane Sylla. Tous droits réservés.</div>
+            <div>Conçu avec passion • White & Gold Edition</div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/cursor.js"></script>
+</body>
+</html>
